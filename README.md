@@ -51,7 +51,3 @@ with 10+ DAX measures.
 - ETL across 5 connected data sources
 - Data storytelling with executive level insight boxes
 
-## Screenshots
-![Sales Overview](screenshots/Sales_Overview.png)
-![Customer Analysis](screenshots/Customer_Analysis.png)
-![Product Performance](screenshots/Product_Performance.png)
